@@ -1,0 +1,26 @@
+name: carbonzero_mobile
+description: CarbonZero Tracker Mobile App
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_bloc: ^8.1.3
+  equatable: ^2.0.5
+  get_it: ^7.6.0
+  dio: ^5.3.3
+  # Add other dependencies as per canvas (if specified, e.g. shared_preferences, etc. but basic for now)
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  bloc_test: ^9.1.4
+  mocktail: ^1.0.0
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true

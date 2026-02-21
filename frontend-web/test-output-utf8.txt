@@ -1,0 +1,68 @@
+﻿node.exe : [33mThe CJS build of Vite's 
+Node API is deprecated. See https://vite.d
+ev/guide/troubleshooting.html#vite-cjs-nod
+e-api-deprecated for more details.[39m
+Au caractère Ligne:1 : 1
++ & "C:\Program Files\nodejs/node.exe" 
+"C:\Program Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecifie 
+   d: ([33mThe CJS bu...e details.[39m  
+  :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeComma 
+   ndError
+ 
+
+[7m[1m[36m RUN [39m[22m[27m [36mv1.6.1[39m [90mC:/Users/flore/OneDrive/Bureau/carbonzero tracker/frontend-web[39m
+
+ [33mÔØ»[39m src/components/__tests__/ActivityForm.spec.ts [2m ([22m[2m1 test[22m [2m|[22m [31m1 failed[39m[2m)[22m[90m 6[2mms[22m[39m
+[31m   [33mÔØ»[31m src/components/__tests__/ActivityForm.spec.ts[2m > [22mActivityForm[2m > [22mrenders correctly[39m
+[31m     ÔåÆ document is not defined[39m
+
+[31mÔÄ»ÔÄ»ÔÄ»ÔÄ»ÔÄ»ÔÄ»ÔÄ»[1m[7m Failed 
+Tests 1 
+[27m[22mÔÄ»ÔÄ»ÔÄ»ÔÄ»ÔÄ»ÔÄ»ÔÄ»[39m
+
+[31m[1m[7m FAIL [27m[22m[39m src/com
+ponents/__tests__/ActivityForm.spec.ts[2m
+ > [22mActivityForm[2m > [22mrenders 
+correctly
+[31m[1mReferenceError[22m: document is 
+not defined[39m
+[90m [2mÔØ»[22m Proxy.mount node_module
+s/@vue/test-utils/dist/vue-test-utils.cjs.
+js:[2m8401:14[22m[39m
+[36m [2mÔØ»[22m src/components/__tests_
+_/ActivityForm.spec.ts:[2m16:25[22m[39m
+    [90m 14| [39m[34mdescribe[39m([32
+m'ActivityForm'[39m[33m,[39m () 
+[33m=>[39m {
+    [90m 15| [39m    
+[34mit[39m([32m'renders 
+correctly'[39m[33m,[39m () 
+[33m=>[39m {
+    [90m 16| [39m        
+[35mconst[39m wrapper [33m=[39m 
+[34mmount[39m([33mActivityForm[39m)
+    [90m   | [39m                       
+ [31m^[39m
+    [90m 17| [39m        [34mexpect[39
+m(wrapper[33m.[39m[34mfind[39m([32m'f
+orm'[39m)[33m.[39m[34mexists[39m())[
+33m.[39m[34mtoBe[39m([35mtrue[39m)
+    [90m 18| [39m        [34mexpect[39
+m(wrapper[33m.[39m[34mfind[39m([32m'b
+utton[type="submit"]'[39m)[33m.[39m[34
+mtext[39m())[33m.[39m[34mtoBe[39m([3
+2m'Rec[39mÔÇª
+
+[31m[2mÔÄ»ÔÄ»ÔÄ»ÔÄ»ÔÄ»ÔÄ»ÔÄ»ÔÄ»ÔÄ»ÔÄ»ÔÄ»
+ÔÄ»ÔÄ»ÔÄ»ÔÄ»ÔÄ»ÔÄ»ÔÄ»ÔÄ»ÔÄ»ÔÄ»ÔÄ»ÔÄ»ÔÄ»[1/
+1]ÔÄ»[22m[39m
+
+[2m Test Files [22m [1m[31m1 failed[39m[22m[90m (1)[39m
+[2m      Tests [22m [1m[31m1 failed[39m[22m[90m (1)[39m
+[2m   Start at [22m 15:56:07
+[2m   Duration [22m 624ms[2m (transform 69ms, setup 0ms, collect 169ms, tests 6ms, environment 0ms, prepare 170ms)[22m
+

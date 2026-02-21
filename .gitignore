@@ -1,0 +1,38 @@
+# General
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Go
+backend/bin/
+backend/vendor/
+backend/coverage.out
+backend/coverage.html
+backend/.env
+
+# Node / Frontend
+frontend-web/node_modules/
+frontend-web/dist/
+frontend-web/.env
+frontend-web/.env.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Flutter / Mobile
+mobile-app/.dart_tool/
+mobile-app/.packages
+mobile-app/build/
+mobile-app/pubspec.lock
+mobile-app/.env
+
+# Terraform / Infra
+infrastructure/.terraform/
+infrastructure/*.tfstate
+infrastructure/*.tfstate.backup
+
+# Local Build Artifacts
+*.exe
+*.dll
+*.so

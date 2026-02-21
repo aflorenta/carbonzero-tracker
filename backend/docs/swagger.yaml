@@ -1,0 +1,122 @@
+basePath: /api/v1
+definitions:
+  domain.ActivityType:
+    enum:
+    - car_travel
+    - flight
+    - public_transport
+    type: string
+    x-enum-varnames:
+    - ActivityTypeCarTransport
+    - ActivityTypeFlight
+    - ActivityTypePublicTransport
+  domain.CarbonActivity:
+    properties:
+      activityType:
+        $ref: '#/definitions/domain.ActivityType'
+      co2Emissions:
+        format: float64
+        type: number
+      distance:
+        format: float64
+        type: number
+      id:
+        type: string
+      timestamp:
+        type: string
+      userID:
+        type: string
+    type: object
+  handler.CreateActivityRequest:
+    properties:
+      distance:
+        type: number
+      type:
+        enum:
+        - car_travel
+        - flight
+        - public_transport
+        type: string
+      user_id:
+        type: string
+    required:
+    - distance
+    - type
+    - user_id
+    type: object
+host: localhost:8080
+info:
+  contact: {}
+  description: API for tracking carbon emissions from activities.
+  title: CarbonZero Tracker API
+  version: "1.0"
+paths:
+  /activities:
+    get:
+      description: Retrieve all activities for a specific user
+      parameters:
+      - description: User ID
+        in: query
+        name: user_id
+        required: true
+        type: string
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            items:
+              $ref: '#/definitions/domain.CarbonActivity'
+            type: array
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "500":
+          description: Internal Server Error
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: Get user activities
+      tags:
+      - activities
+    post:
+      consumes:
+      - application/json
+      description: Calculate Co2 emissions and record an activity
+      parameters:
+      - description: Activity Request
+        in: body
+        name: activity
+        required: true
+        schema:
+          $ref: '#/definitions/handler.CreateActivityRequest'
+      produces:
+      - application/json
+      responses:
+        "201":
+          description: Created
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "500":
+          description: Internal Server Error
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: Record a new activity
+      tags:
+      - activities
+swagger: "2.0"

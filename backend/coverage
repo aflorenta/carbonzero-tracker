@@ -1,0 +1,27 @@
+mode: set
+carbonzero-tracker/backend/internal/core/domain/activity.go:35.122,36.24 1 1
+carbonzero-tracker/backend/internal/core/domain/activity.go:36.24,38.3 1 1
+carbonzero-tracker/backend/internal/core/domain/activity.go:39.2,39.18 1 1
+carbonzero-tracker/backend/internal/core/domain/activity.go:39.18,41.3 1 1
+carbonzero-tracker/backend/internal/core/domain/activity.go:42.2,42.13 1 1
+carbonzero-tracker/backend/internal/core/domain/activity.go:42.13,44.3 1 1
+carbonzero-tracker/backend/internal/core/domain/activity.go:46.2,53.8 1 1
+carbonzero-tracker/backend/internal/core/services/get_activities.go:22.25,28.2 1 1
+carbonzero-tracker/backend/internal/core/services/get_activities.go:30.111,35.35 3 1
+carbonzero-tracker/backend/internal/core/services/get_activities.go:35.35,37.72 2 1
+carbonzero-tracker/backend/internal/core/services/get_activities.go:37.72,39.4 1 1
+carbonzero-tracker/backend/internal/core/services/get_activities.go:44.2,45.16 2 1
+carbonzero-tracker/backend/internal/core/services/get_activities.go:45.16,47.3 1 1
+carbonzero-tracker/backend/internal/core/services/get_activities.go:50.2,51.16 2 1
+carbonzero-tracker/backend/internal/core/services/get_activities.go:51.16,53.3 1 1
+carbonzero-tracker/backend/internal/core/services/get_activities.go:55.2,55.24 1 1
+carbonzero-tracker/backend/internal/core/services/record_activity.go:20.26,26.2 1 1
+carbonzero-tracker/backend/internal/core/services/record_activity.go:34.96,37.16 2 1
+carbonzero-tracker/backend/internal/core/services/record_activity.go:37.16,39.3 1 1
+carbonzero-tracker/backend/internal/core/services/record_activity.go:42.2,43.16 2 1
+carbonzero-tracker/backend/internal/core/services/record_activity.go:43.16,45.3 1 0
+carbonzero-tracker/backend/internal/core/services/record_activity.go:48.2,48.52 1 1
+carbonzero-tracker/backend/internal/core/services/record_activity.go:48.52,50.3 1 1
+carbonzero-tracker/backend/internal/core/services/record_activity.go:53.2,53.80 1 1
+carbonzero-tracker/backend/internal/core/services/record_activity.go:53.80,59.3 1 1
+carbonzero-tracker/backend/internal/core/services/record_activity.go:61.2,61.12 1 1
